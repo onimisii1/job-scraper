@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-09 20:04 UTC",
-  "count": 1847,
+  "updated": "2026-12-10 22:02 UTC",
+  "count": 1835,
   "jobs": [
-    {
-      "company": "stripe",
-      "title": "Account Executive, AI Sales",
-      "location": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8138044"
-    },
     {
       "company": "stripe",
       "title": "Account Executive, AI Sales",
@@ -16,9 +10,9 @@
     },
     {
       "company": "stripe",
-      "title": "Account Executive, AI Startups - Grower",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8238731"
+      "title": "Account Executive, AI Sales",
+      "location": "San Francisco, CA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8138044"
     },
     {
       "company": "stripe",
@@ -88,12 +82,6 @@
     },
     {
       "company": "stripe",
-      "title": "Account Executive, Enterprise",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8079514"
-    },
-    {
-      "company": "stripe",
       "title": "Account Executive- Enterprise Grower",
       "location": "London",
       "url": "https://stripe.com/jobs/search?gh_jid=8319488"
@@ -121,6 +109,12 @@
       "title": "Account Executive, Enterprise Grower (Israel)",
       "location": "Israel",
       "url": "https://stripe.com/jobs/search?gh_jid=8114458"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Enterprise - Hunter",
+      "location": "San Francisco, Seattle, Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261"
     },
     {
       "company": "stripe",
@@ -157,6 +151,12 @@
       "title": "Account Executive Enterprise (Korean-speaking, Singapore based)",
       "location": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=8348835"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Enterprise Marketplaces (Grower)",
+      "location": "Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431965"
     },
     {
       "company": "stripe",
@@ -316,6 +316,12 @@
     },
     {
       "company": "stripe",
+      "title": "Account Executive Product (Billing) - China",
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8416478"
+    },
+    {
+      "company": "stripe",
       "title": "Account Executive Product - Billing (Japanese Fluency)",
       "location": "Japan, Tokyo",
       "url": "https://stripe.com/jobs/search?gh_jid=8188088"
@@ -329,14 +335,14 @@
     {
       "company": "stripe",
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-      "location": "SF, NYC",
-      "url": "https://stripe.com/jobs/search?gh_jid=8412983"
+      "location": "NYC, SF",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412977"
     },
     {
       "company": "stripe",
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-      "location": "NYC, SF",
-      "url": "https://stripe.com/jobs/search?gh_jid=8412977"
+      "location": "SF, NYC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8412983"
     },
     {
       "company": "stripe",
@@ -388,6 +394,12 @@
     },
     {
       "company": "stripe",
+      "title": "Account Executive, Product - Issuing & Treasury (Hunter)",
+      "location": "San Francisco, NYC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8413289"
+    },
+    {
+      "company": "stripe",
       "title": "Account Executive, Product - Link",
       "location": "NYC, SF",
       "url": "https://stripe.com/jobs/search?gh_jid=8049828"
@@ -403,6 +415,12 @@
       "title": "Account Executive, Product (Payouts) - Hunter",
       "location": "New York",
       "url": "https://stripe.com/jobs/search?gh_jid=8196269"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
+      "location": "New York, South San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467498"
     },
     {
       "company": "stripe",
@@ -463,12 +481,6 @@
       "title": "Account Executive, Product Sales - Stablecoin Issuing",
       "location": "SF, NYC, remote",
       "url": "https://stripe.com/jobs/search?gh_jid=7456716"
-    },
-    {
-      "company": "stripe",
-      "title": "Account Executive, Product Sales - Tax",
-      "location": "US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8190048"
     },
     {
       "company": "stripe",
@@ -538,6 +550,12 @@
     },
     {
       "company": "stripe",
+      "title": "Account Executive, SMB (Hunter)",
+      "location": "Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=8280264"
+    },
+    {
+      "company": "stripe",
       "title": "Account Executive, SMB Hunter (Central Eastern Europe)",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8258364"
@@ -586,7 +604,7 @@
     },
     {
       "company": "stripe",
-      "title": "Account Executive, Startups - Existing Business",
+      "title": "Account Executive, Startups - Existing Business (English speaking)",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8319491"
     },
@@ -595,12 +613,6 @@
       "title": "Account Executive, Startups (Grower)",
       "location": "Chicago",
       "url": "https://stripe.com/jobs/search?gh_jid=8287920"
-    },
-    {
-      "company": "stripe",
-      "title": "Account Executive, Startups (Grower)",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8280266"
     },
     {
       "company": "stripe",
@@ -625,6 +637,12 @@
       "title": "Account Executive, Startups - Grower (Italian Fluency)",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8319823"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Startups (Hunter)",
+      "location": "New York City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8354752"
     },
     {
       "company": "stripe",
@@ -659,26 +677,26 @@
     {
       "company": "stripe",
       "title": "Account Executive, Velocity Platforms (Hunter)",
-      "location": "Chicago, IL; New York, NY; San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267839"
-    },
-    {
-      "company": "stripe",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "location": "New York, NY",
-      "url": "https://stripe.com/jobs/search?gh_jid=8304836"
-    },
-    {
-      "company": "stripe",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
       "location": "San Francisco, CA",
       "url": "https://stripe.com/jobs/search?gh_jid=8304841"
     },
     {
       "company": "stripe",
       "title": "Account Executive, Velocity Platforms (Hunter)",
+      "location": "Chicago, IL; New York, NY; San Francisco, CA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267839"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
       "location": "Chicago, IL",
       "url": "https://stripe.com/jobs/search?gh_jid=8267841"
+    },
+    {
+      "company": "stripe",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "location": "New York, NY",
+      "url": "https://stripe.com/jobs/search?gh_jid=8304836"
     },
     {
       "company": "stripe",
@@ -691,12 +709,6 @@
       "title": "Account Executive - Velocity SMB Grower",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8195480"
-    },
-    {
-      "company": "stripe",
-      "title": "Account Executive, Velocity SMB Hunter",
-      "location": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8195478"
     },
     {
       "company": "stripe",
@@ -737,14 +749,14 @@
     {
       "company": "stripe",
       "title": "Administrative Coordinator",
-      "location": "Mexico City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8435332"
+      "location": "Dublin, IE",
+      "url": "https://stripe.com/jobs/search?gh_jid=8442867"
     },
     {
       "company": "stripe",
       "title": "Administrative Coordinator",
-      "location": "Dublin, IE",
-      "url": "https://stripe.com/jobs/search?gh_jid=8442867"
+      "location": "Mexico City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8435332"
     },
     {
       "company": "stripe",
@@ -769,12 +781,6 @@
       "title": "AMER Data Analyst - Sales Strategy and Operations",
       "location": "Chicago, US Remote, SF, NYC, Seattle",
       "url": "https://stripe.com/jobs/search?gh_jid=8354566"
-    },
-    {
-      "company": "stripe",
-      "title": "Americas Field Marketing, Velocity",
-      "location": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332884"
     },
     {
       "company": "stripe",
@@ -845,14 +851,14 @@
     {
       "company": "stripe",
       "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "SEA, SF, NY, Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=7476555"
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
     },
     {
       "company": "stripe",
       "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
+      "location": "SEA, SF, NY, Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=7476555"
     },
     {
       "company": "stripe",
@@ -958,12 +964,6 @@
     },
     {
       "company": "stripe",
-      "title": "Commercial Credit Operations Manager",
-      "location": "Chicago, Atlanta, US-Remote, Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8213951"
-    },
-    {
-      "company": "stripe",
       "title": "Communications Manager, APAC",
       "location": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=7684149"
@@ -973,12 +973,6 @@
       "title": "Consumer Operations Associate",
       "location": "Mexico City",
       "url": "https://stripe.com/jobs/search?gh_jid=7967890"
-    },
-    {
-      "company": "stripe",
-      "title": "Core Recruiter (Fixed Term)",
-      "location": "Chicago, Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8301957"
     },
     {
       "company": "stripe",
@@ -1021,12 +1015,6 @@
       "title": "Credit Risk Operations Associate",
       "location": "Bangalore",
       "url": "https://stripe.com/jobs/search?gh_jid=8104748"
-    },
-    {
-      "company": "stripe",
-      "title": "Critical Support Manager - Escalations",
-      "location": "Seattle or San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8190032"
     },
     {
       "company": "stripe",
@@ -1108,21 +1096,9 @@
     },
     {
       "company": "stripe",
-      "title": "Customer Success Manager, Revenue Suite",
-      "location": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8237366"
-    },
-    {
-      "company": "stripe",
       "title": "Customer Support Specialist, Clerky",
       "location": "Canada",
       "url": "https://stripe.com/jobs/search?gh_jid=8275558"
-    },
-    {
-      "company": "stripe",
-      "title": "Data Analyst",
-      "location": "US",
-      "url": "https://stripe.com/jobs/search?gh_jid=5601881"
     },
     {
       "company": "stripe",
@@ -1132,15 +1108,27 @@
     },
     {
       "company": "stripe",
-      "title": "Data Analyst, Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+      "title": "Data Analyst",
+      "location": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881"
     },
     {
       "company": "stripe",
       "title": "Data Analyst, Intern",
       "location": "New York, Seattle, South San Francisco HQ",
       "url": "https://stripe.com/jobs/search?gh_jid=8194291"
+    },
+    {
+      "company": "stripe",
+      "title": "Data Analyst, Intern",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+    },
+    {
+      "company": "stripe",
+      "title": "Data Insights Specialist",
+      "location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8352145"
     },
     {
       "company": "stripe",
@@ -1181,14 +1169,14 @@
     {
       "company": "stripe",
       "title": "Deal Strategist",
-      "location": "Dublin/London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8396168"
+      "location": "US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
     },
     {
       "company": "stripe",
       "title": "Deal Strategist",
-      "location": "US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=7958150"
+      "location": "Dublin/London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8396168"
     },
     {
       "company": "stripe",
@@ -1373,7 +1361,7 @@
     {
       "company": "stripe",
       "title": "Engineering Manager, Terminal",
-      "location": "Toronto, Canada",
+      "location": "Toronto, Seattle, San Francisco, New York",
       "url": "https://stripe.com/jobs/search?gh_jid=7769005"
     },
     {
@@ -1385,14 +1373,14 @@
     {
       "company": "stripe",
       "title": "Enterprise Account Executive - Grower",
-      "location": "Sydney Or Melbourne",
-      "url": "https://stripe.com/jobs/search?gh_jid=8336023"
+      "location": "Auckland, New Zealand",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330789"
     },
     {
       "company": "stripe",
       "title": "Enterprise Account Executive - Grower",
-      "location": "Auckland, New Zealand",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330789"
+      "location": "Sydney Or Melbourne",
+      "url": "https://stripe.com/jobs/search?gh_jid=8336023"
     },
     {
       "company": "stripe",
@@ -1536,13 +1524,13 @@
       "company": "stripe",
       "title": "Forward Deployed AI Accelerator, Marketing",
       "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=8395851"
+      "url": "https://stripe.com/jobs/search?gh_jid=7747640"
     },
     {
       "company": "stripe",
       "title": "Forward Deployed AI Accelerator, Marketing",
       "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=7747640"
+      "url": "https://stripe.com/jobs/search?gh_jid=8395851"
     },
     {
       "company": "stripe",
@@ -1577,14 +1565,14 @@
     {
       "company": "stripe",
       "title": "Fraud Strategist",
-      "location": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8195058"
+      "location": "Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112448"
     },
     {
       "company": "stripe",
       "title": "Fraud Strategist",
-      "location": "Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, Toro",
-      "url": "https://stripe.com/jobs/search?gh_jid=8112448"
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8195058"
     },
     {
       "company": "stripe",
@@ -1804,12 +1792,6 @@
     },
     {
       "company": "stripe",
-      "title": "Head of Events, Works in Progress",
-      "location": "SF, NYC",
-      "url": "https://stripe.com/jobs/search?gh_jid=8180845"
-    },
-    {
-      "company": "stripe",
       "title": "Head of Global Partnerships and Startup and Ecosystem Product, Finance & Strategy",
       "location": "SF, NYC, SEA",
       "url": "https://stripe.com/jobs/search?gh_jid=8404667"
@@ -1840,12 +1822,6 @@
     },
     {
       "company": "stripe",
-      "title": "Head of Southern Europe Revenue & Growth",
-      "location": "Madrid",
-      "url": "https://stripe.com/jobs/search?gh_jid=8264423"
-    },
-    {
-      "company": "stripe",
       "title": "Head of Specialist Solutions Architecture, Revenue Suite (AMER)",
       "location": "SF",
       "url": "https://stripe.com/jobs/search?gh_jid=7523947"
@@ -1873,6 +1849,12 @@
       "title": "High School Internship, Software Engineering (Summer 2027)",
       "location": "Seattle, San Francisco",
       "url": "https://stripe.com/jobs/search?gh_jid=8241260"
+    },
+    {
+      "company": "stripe",
+      "title": "HR Operations Team Lead (Centralized Operations)",
+      "location": "Mexico City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8196283"
     },
     {
       "company": "stripe",
@@ -2082,25 +2064,25 @@
       "company": "stripe",
       "title": "Large User Sales Managers, Platform Partnerships",
       "location": "New York, NY; Chicago, IL or San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368638"
+      "url": "https://stripe.com/jobs/search?gh_jid=8209647"
     },
     {
       "company": "stripe",
       "title": "Large User Sales Managers, Platform Partnerships",
       "location": "New York, NY; Chicago, IL or San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209647"
-    },
-    {
-      "company": "stripe",
-      "title": "Legal Entity Controller",
-      "location": "Bangalore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8364864"
+      "url": "https://stripe.com/jobs/search?gh_jid=8368638"
     },
     {
       "company": "stripe",
       "title": "Legal Entity Controller",
       "location": "Bangalore",
       "url": "https://stripe.com/jobs/search?gh_jid=6209187"
+    },
+    {
+      "company": "stripe",
+      "title": "Legal Entity Controller",
+      "location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8364864"
     },
     {
       "company": "stripe",
@@ -2189,20 +2171,20 @@
     {
       "company": "stripe",
       "title": "Manager, Recruiting and Interviewing Operations",
-      "location": "US-REM",
+      "location": "US-REM, CHI, ATL",
       "url": "https://stripe.com/jobs/search?gh_jid=8438345"
-    },
-    {
-      "company": "stripe",
-      "title": "Manager, Sales Development",
-      "location": "Chicago, Illinois",
-      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
     },
     {
       "company": "stripe",
       "title": "Manager, Sales Development",
       "location": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=8350106"
+    },
+    {
+      "company": "stripe",
+      "title": "Manager, Sales Development",
+      "location": "Chicago, Illinois",
+      "url": "https://stripe.com/jobs/search?gh_jid=7896538"
     },
     {
       "company": "stripe",
@@ -2237,14 +2219,14 @@
     {
       "company": "stripe",
       "title": "Manager, Technical Account Management",
-      "location": "San Francisco or Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8152136"
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8154304"
     },
     {
       "company": "stripe",
       "title": "Manager, Technical Account Management",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8154304"
+      "location": "San Francisco or Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=8152136"
     },
     {
       "company": "stripe",
@@ -2404,9 +2386,9 @@
     },
     {
       "company": "stripe",
-      "title": "Partner Development Manager",
-      "location": "Mexico",
-      "url": "https://stripe.com/jobs/search?gh_jid=8096790"
+      "title": "Paid Media Lead, OpenRouter",
+      "location": "US - Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8440115"
     },
     {
       "company": "stripe",
@@ -2449,12 +2431,6 @@
       "title": "Partner Development Manager, Strategic Payment Partnerships",
       "location": "US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8275513"
-    },
-    {
-      "company": "stripe",
-      "title": "Partner Events Manager",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8407184"
     },
     {
       "company": "stripe",
@@ -2519,14 +2495,20 @@
     {
       "company": "stripe",
       "title": "People Consultant",
+      "location": "Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=7866374"
+    },
+    {
+      "company": "stripe",
+      "title": "People Consultant",
       "location": "Dublin, Ireland",
       "url": "https://stripe.com/jobs/search?gh_jid=8439340"
     },
     {
       "company": "stripe",
-      "title": "People Consultant",
-      "location": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=7866374"
+      "title": "People Partner, Go To Market",
+      "location": "San Francisco, Seattle or NYC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8248092"
     },
     {
       "company": "stripe",
@@ -2548,15 +2530,33 @@
     },
     {
       "company": "stripe",
-      "title": "PhD Data Scientist, Intern",
-      "location": "New York, Seattle, South San Francisco HQ",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194283"
+      "title": "People Support Associate (Core Ops)",
+      "location": "Bangalore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8447255"
+    },
+    {
+      "company": "stripe",
+      "title": "People Support Associate (Recruitment Coordination)",
+      "location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8447243"
+    },
+    {
+      "company": "stripe",
+      "title": "People Support Associate (Talent Mobility)",
+      "location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8447237"
     },
     {
       "company": "stripe",
       "title": "PhD Data Scientist, Intern",
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8194285"
+    },
+    {
+      "company": "stripe",
+      "title": "PhD Data Scientist, Intern",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283"
     },
     {
       "company": "stripe",
@@ -2657,14 +2657,14 @@
     {
       "company": "stripe",
       "title": "Product Design Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+      "location": "San Francisco, Seattle, New York City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681"
     },
     {
       "company": "stripe",
       "title": "Product Design Intern",
-      "location": "San Francisco, Seattle, New York City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332681"
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332683"
     },
     {
       "company": "stripe",
@@ -2783,14 +2783,14 @@
     {
       "company": "stripe",
       "title": "Product Manager, Payment Methods, EMEA",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8384780"
+      "location": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8406995"
     },
     {
       "company": "stripe",
       "title": "Product Manager, Payment Methods, EMEA",
-      "location": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8406995"
+      "location": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384780"
     },
     {
       "company": "stripe",
@@ -2879,14 +2879,14 @@
     {
       "company": "stripe",
       "title": "Product Operations Manager",
-      "location": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8315943"
+      "location": "NYC, SF, Seattle, US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8435342"
     },
     {
       "company": "stripe",
       "title": "Product Operations Manager",
-      "location": "NYC, SF, Seattle, US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8435342"
+      "location": "US Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8315943"
     },
     {
       "company": "stripe",
@@ -2962,33 +2962,27 @@
     },
     {
       "company": "stripe",
-      "title": "Public Sector Operations Lead, UK",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8096121"
-    },
-    {
-      "company": "stripe",
       "title": "Real Estate Transactions Manager",
       "location": "New York",
       "url": "https://stripe.com/jobs/search?gh_jid=8393866"
     },
     {
       "company": "stripe",
-      "title": "Recruiting Business Operations Analyst",
+      "title": "Recruiting Biz Ops - Business Analyst",
       "location": "US-Remote, Chicago, Atlanta",
       "url": "https://stripe.com/jobs/search?gh_jid=8404120"
     },
     {
       "company": "stripe",
       "title": "Recruiting Scheduler",
-      "location": "New York",
-      "url": "https://stripe.com/jobs/search?gh_jid=8337362"
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8301264"
     },
     {
       "company": "stripe",
       "title": "Recruiting Scheduler",
-      "location": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8301264"
+      "location": "New York",
+      "url": "https://stripe.com/jobs/search?gh_jid=8337362"
     },
     {
       "company": "stripe",
@@ -3023,14 +3017,14 @@
     {
       "company": "stripe",
       "title": "Renewals Specialist",
-      "location": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8210218"
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8432344"
     },
     {
       "company": "stripe",
       "title": "Renewals Specialist",
-      "location": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8432344"
+      "location": "Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=8210218"
     },
     {
       "company": "stripe",
@@ -3064,12 +3058,6 @@
     },
     {
       "company": "stripe",
-      "title": "Risk Partnerships Manager, Banking",
-      "location": "London, Dublin, UK-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8178563"
-    },
-    {
-      "company": "stripe",
       "title": "Risk Partnerships Manager, Networks and Acquiring",
       "location": "US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8326098"
@@ -3079,12 +3067,6 @@
       "title": "SaaS Platform and AI Partner Marketing Lead",
       "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
       "url": "https://stripe.com/jobs/search?gh_jid=8248507"
-    },
-    {
-      "company": "stripe",
-      "title": "Sales Compensation Design Lead",
-      "location": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=7862938"
     },
     {
       "company": "stripe",
@@ -3143,26 +3125,26 @@
     {
       "company": "stripe",
       "title": "Sales Manager, Account Executives - Startups (Grower)",
-      "location": "San Francisco or Chicago",
+      "location": "Chicago",
       "url": "https://stripe.com/jobs/search?gh_jid=7368924"
     },
     {
       "company": "stripe",
       "title": "Sales Manager, AI Startups - Grower",
-      "location": "New York City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8458015"
-    },
-    {
-      "company": "stripe",
-      "title": "Sales Manager, Billing",
-      "location": "New York, San Francisco, Chicago, Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8156998"
+      "location": "San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8458010"
     },
     {
       "company": "stripe",
       "title": "Sales Manager, Billing",
       "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
       "url": "https://stripe.com/jobs/search?gh_jid=8326189"
+    },
+    {
+      "company": "stripe",
+      "title": "Sales Manager, Billing",
+      "location": "New York, San Francisco, Chicago, Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=8156998"
     },
     {
       "company": "stripe",
@@ -3238,18 +3220,6 @@
     },
     {
       "company": "stripe",
-      "title": "Sales Manager, Startups - Hunter",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267829"
-    },
-    {
-      "company": "stripe",
-      "title": "Sales Manager, Startups - Hunter",
-      "location": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8191706"
-    },
-    {
-      "company": "stripe",
       "title": "Sales Manager, Tax",
       "location": "London",
       "url": "https://stripe.com/jobs/search?gh_jid=8411219"
@@ -3280,21 +3250,9 @@
     },
     {
       "company": "stripe",
-      "title": "Sanctions, Operations Associate(CDMX)",
-      "location": "Mexico City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8017084"
-    },
-    {
-      "company": "stripe",
       "title": "Scale Partner Marketing Lead",
       "location": "San Francisco, Seattle, New York, Chicago, Atlanta, Remote in the US",
       "url": "https://stripe.com/jobs/search?gh_jid=8175627"
-    },
-    {
-      "company": "stripe",
-      "title": "SDC Recruiter",
-      "location": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=8237526"
     },
     {
       "company": "stripe",
@@ -3304,15 +3262,15 @@
     },
     {
       "company": "stripe",
-      "title": "Second-Line Manager, Enterprise Sales",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8318719"
+      "title": "SDC Recruiter",
+      "location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8237526"
     },
     {
       "company": "stripe",
-      "title": "Security Engineer",
-      "location": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8174965"
+      "title": "Second-Line Manager, Enterprise Sales",
+      "location": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318719"
     },
     {
       "company": "stripe",
@@ -3323,14 +3281,14 @@
     {
       "company": "stripe",
       "title": "Security Engineer, Bridge",
-      "location": "SF, New York, Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=7776179"
+      "location": "Luxembourg",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209307"
     },
     {
       "company": "stripe",
       "title": "Security Engineer, Bridge",
-      "location": "Luxembourg",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209307"
+      "location": "SF, New York, Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=7776179"
     },
     {
       "company": "stripe",
@@ -3343,12 +3301,6 @@
       "title": "Security Engineer, Privy",
       "location": "NYC-Privy",
       "url": "https://stripe.com/jobs/search?gh_jid=8306475"
-    },
-    {
-      "company": "stripe",
-      "title": "Security GRC Analyst, BBSA",
-      "location": "Luxembourg",
-      "url": "https://stripe.com/jobs/search?gh_jid=8443028"
     },
     {
       "company": "stripe",
@@ -3521,26 +3473,20 @@
     {
       "company": "stripe",
       "title": "Software Engineer, New Grad",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8157838"
-    },
-    {
-      "company": "stripe",
-      "title": "Software Engineer, New Grad",
       "location": "Bangalore",
       "url": "https://stripe.com/jobs/search?gh_jid=8130876"
     },
     {
       "company": "stripe",
       "title": "Software Engineer, New Grad",
-      "location": "Bucharest",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130922"
+      "location": "Taiwan",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
     },
     {
       "company": "stripe",
       "title": "Software Engineer, New Grad",
-      "location": "Taiwan",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299"
+      "location": "Bucharest",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130922"
     },
     {
       "company": "stripe",
@@ -3553,6 +3499,12 @@
       "title": "Software Engineer, New Grad",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8130881"
+    },
+    {
+      "company": "stripe",
+      "title": "Software Engineer, New Grad",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8157838"
     },
     {
       "company": "stripe",
@@ -3719,12 +3671,6 @@
     {
       "company": "stripe",
       "title": "Solutions Architect, Metronome (AI Native)",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368260"
-    },
-    {
-      "company": "stripe",
-      "title": "Solutions Architect, Metronome (AI Native)",
       "location": "London",
       "url": "https://stripe.com/jobs/search?gh_jid=8168813"
     },
@@ -3839,14 +3785,14 @@
     {
       "company": "stripe",
       "title": "Specialist Solutions Architect, Tax",
-      "location": "Chicago, Atlanta, Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8090244"
+      "location": "AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8331459"
     },
     {
       "company": "stripe",
       "title": "Specialist Solutions Architect, Tax",
-      "location": "AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8331459"
+      "location": "Chicago, Atlanta, Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8090244"
     },
     {
       "company": "stripe",
@@ -3871,6 +3817,12 @@
       "title": "Staff Data Scientist, Fraud",
       "location": "N/A",
       "url": "https://stripe.com/jobs/search?gh_jid=8323907"
+    },
+    {
+      "company": "stripe",
+      "title": "Staff Data Scientist, MaaS Risk",
+      "location": "N/A",
+      "url": "https://stripe.com/jobs/search?gh_jid=8443759"
     },
     {
       "company": "stripe",
@@ -4012,21 +3964,9 @@
     },
     {
       "company": "stripe",
-      "title": "Staff Product Manager, Issuing",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8043083"
-    },
-    {
-      "company": "stripe",
       "title": "Staff Product Manager, Mobile",
       "location": "New York City, Toronto, Chicago, EMEA, or Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8140438"
-    },
-    {
-      "company": "stripe",
-      "title": "Staff Product Manager, Payments Intelligence",
-      "location": "NYC, SF, Seattle, US - Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8209996"
     },
     {
       "company": "stripe",
@@ -4039,12 +3979,6 @@
       "title": "Staff Product Manager, Sail Core",
       "location": "New York, US - Remote (East Coast), Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=7913698"
-    },
-    {
-      "company": "stripe",
-      "title": "Staff Product Manager,  Startup Products",
-      "location": "NYC, Chicago, Seattle, San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8176254"
     },
     {
       "company": "stripe",
@@ -4061,20 +3995,8 @@
     {
       "company": "stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "location": "Berlin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356916"
-    },
-    {
-      "company": "stripe",
-      "title": "Staff Security Engineer, Abuse Control",
       "location": "Bucharest",
       "url": "https://stripe.com/jobs/search?gh_jid=8356912"
-    },
-    {
-      "company": "stripe",
-      "title": "Staff Security Engineer, Abuse Control",
-      "location": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8211180"
     },
     {
       "company": "stripe",
@@ -4087,6 +4009,18 @@
       "title": "Staff Security Engineer, Abuse Control",
       "location": "Barcelona",
       "url": "https://stripe.com/jobs/search?gh_jid=8356917"
+    },
+    {
+      "company": "stripe",
+      "title": "Staff Security Engineer, Abuse Control",
+      "location": "Berlin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356916"
+    },
+    {
+      "company": "stripe",
+      "title": "Staff Security Engineer, Abuse Control",
+      "location": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8211180"
     },
     {
       "company": "stripe",
@@ -4144,21 +4078,9 @@
     },
     {
       "company": "stripe",
-      "title": "Staff Software Engineer, Startup Products",
-      "location": "N/A",
-      "url": "https://stripe.com/jobs/search?gh_jid=8146271"
-    },
-    {
-      "company": "stripe",
       "title": "Staff Software Engineer - Stripe Tax",
       "location": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8274582"
-    },
-    {
-      "company": "stripe",
-      "title": "Startup Partnerships - Y Combinator",
-      "location": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8181026"
     },
     {
       "company": "stripe",
@@ -4186,6 +4108,12 @@
     },
     {
       "company": "stripe",
+      "title": "Strategic Account Executive, AI Startups - Grower",
+      "location": "San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8383698"
+    },
+    {
+      "company": "stripe",
       "title": "Strategic Account Executive, Existing Business (Central Eastern Europe)",
       "location": "Poland OR Romania",
       "url": "https://stripe.com/jobs/search?gh_jid=8332821"
@@ -4195,6 +4123,12 @@
       "title": "Strategic Account Executive, Platforms",
       "location": "London",
       "url": "https://stripe.com/jobs/search?gh_jid=8129954"
+    },
+    {
+      "company": "stripe",
+      "title": "Strategic Account Executive, Startups - Grower",
+      "location": "San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8280266"
     },
     {
       "company": "stripe",
@@ -4300,6 +4234,12 @@
     },
     {
       "company": "stripe",
+      "title": "Technical Program Manager, Connect",
+      "location": "Remote in the US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8042055"
+    },
+    {
+      "company": "stripe",
       "title": "Technical Program Manager, Extensibility",
       "location": "Remote US",
       "url": "https://stripe.com/jobs/search?gh_jid=8114397"
@@ -4318,12 +4258,6 @@
     },
     {
       "company": "stripe",
-      "title": "Technical Program Manager, Money-as-a-Service",
-      "location": "Remote in the US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8042055"
-    },
-    {
-      "company": "stripe",
       "title": "Technical Program Manager, Security",
       "location": "NYC-Privy",
       "url": "https://stripe.com/jobs/search?gh_jid=8431441"
@@ -4333,6 +4267,12 @@
       "title": "Technical Program Manager, Terminal",
       "location": "San Francisco, CA",
       "url": "https://stripe.com/jobs/search?gh_jid=8304858"
+    },
+    {
+      "company": "stripe",
+      "title": "Technical Recruiter (Fixed Term Contract)",
+      "location": "TOR",
+      "url": "https://stripe.com/jobs/search?gh_jid=8163183"
     },
     {
       "company": "stripe",
@@ -4349,18 +4289,6 @@
     {
       "company": "stripe",
       "title": "Technical Solutions Engineer",
-      "location": "Seattle, WA, Remote-US",
-      "url": "https://stripe.com/jobs/search?gh_jid=7377101"
-    },
-    {
-      "company": "stripe",
-      "title": "Technical Solutions Engineer",
-      "location": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368656"
-    },
-    {
-      "company": "stripe",
-      "title": "Technical Solutions Engineer",
       "location": "Chicago, IL, Seattle, WA",
       "url": "https://stripe.com/jobs/search?gh_jid=7919030"
     },
@@ -4372,9 +4300,15 @@
     },
     {
       "company": "stripe",
-      "title": "Technical Support Engineer (EMEA), Metronome",
-      "location": "London, Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=7737248"
+      "title": "Technical Solutions Engineer",
+      "location": "Seattle, WA, Remote-US",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101"
+    },
+    {
+      "company": "stripe",
+      "title": "Technical Solutions Engineer",
+      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8368656"
     },
     {
       "company": "stripe",
@@ -4468,6 +4402,12 @@
     },
     {
       "company": "coinbase",
+      "title": "Associate Manager, Broker-dealer Compliance",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670"
+    },
+    {
+      "company": "coinbase",
       "title": "Associate Manager, SOX and Internal Controls",
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8394348?gh_jid=8394348"
@@ -4541,20 +4481,8 @@
     {
       "company": "coinbase",
       "title": "Complaints Analyst III",
-      "location": "London, UK",
-      "url": "https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787"
-    },
-    {
-      "company": "coinbase",
-      "title": "Complaints Analyst III",
       "location": "Remote - Singapore",
       "url": "https://www.coinbase.com/careers/positions/8439396?gh_jid=8439396"
-    },
-    {
-      "company": "coinbase",
-      "title": "Complaints Analyst III",
-      "location": "Remote - Singapore",
-      "url": "https://www.coinbase.com/careers/positions/8439428?gh_jid=8439428"
     },
     {
       "company": "coinbase",
@@ -4565,14 +4493,8 @@
     {
       "company": "coinbase",
       "title": "Complaints Analyst III",
-      "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8434567?gh_jid=8434567"
-    },
-    {
-      "company": "coinbase",
-      "title": "Complaints Analyst III",
-      "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8434564?gh_jid=8434564"
+      "location": "London, UK",
+      "url": "https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787"
     },
     {
       "company": "coinbase",
@@ -4584,13 +4506,13 @@
       "company": "coinbase",
       "title": "Complaints Analyst III",
       "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8434558?gh_jid=8434558"
+      "url": "https://www.coinbase.com/careers/positions/8434564?gh_jid=8434564"
     },
     {
       "company": "coinbase",
       "title": "Complaints Analyst III",
       "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8434570?gh_jid=8434570"
+      "url": "https://www.coinbase.com/careers/positions/8434558?gh_jid=8434558"
     },
     {
       "company": "coinbase",
@@ -4600,15 +4522,21 @@
     },
     {
       "company": "coinbase",
-      "title": "Compliance, International Investigations Associate",
-      "location": "Remote - UK",
-      "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726"
+      "title": "Complaints Analyst III",
+      "location": "Remote - Singapore",
+      "url": "https://www.coinbase.com/careers/positions/8439428?gh_jid=8439428"
     },
     {
       "company": "coinbase",
       "title": "Compliance, International Investigations Associate",
       "location": "Remote - Luxembourg",
       "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720"
+    },
+    {
+      "company": "coinbase",
+      "title": "Compliance, International Investigations Associate",
+      "location": "Remote - UK",
+      "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726"
     },
     {
       "company": "coinbase",
@@ -4686,13 +4614,13 @@
       "company": "coinbase",
       "title": "Customer Support Specialist ll",
       "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029"
+      "url": "https://www.coinbase.com/careers/positions/8337209?gh_jid=8337209"
     },
     {
       "company": "coinbase",
       "title": "Customer Support Specialist ll",
       "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8346064?gh_jid=8346064"
+      "url": "https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029"
     },
     {
       "company": "coinbase",
@@ -4704,7 +4632,7 @@
       "company": "coinbase",
       "title": "Customer Support Specialist ll",
       "location": "Manila, Philippines",
-      "url": "https://www.coinbase.com/careers/positions/8337209?gh_jid=8337209"
+      "url": "https://www.coinbase.com/careers/positions/8346064?gh_jid=8346064"
     },
     {
       "company": "coinbase",
@@ -4882,6 +4810,12 @@
     },
     {
       "company": "coinbase",
+      "title": "Lead Analyst, Insider Threat",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393"
+    },
+    {
+      "company": "coinbase",
       "title": "Machine Learning Engineer, CX Intelligence",
       "location": "Remote - Brazil",
       "url": "https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260"
@@ -4996,12 +4930,6 @@
     },
     {
       "company": "coinbase",
-      "title": "Product Design Intern",
-      "location": "Hybrid - San Francisco, CA",
-      "url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339"
-    },
-    {
-      "company": "coinbase",
       "title": "Product Manager II, Advanced Trading",
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909"
@@ -5063,18 +4991,6 @@
     {
       "company": "coinbase",
       "title": "Risk & Monitoring Analyst III",
-      "location": "Remote - UK",
-      "url": "https://www.coinbase.com/careers/positions/8147696?gh_jid=8147696"
-    },
-    {
-      "company": "coinbase",
-      "title": "Risk & Monitoring Analyst III",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597"
-    },
-    {
-      "company": "coinbase",
-      "title": "Risk & Monitoring Analyst III",
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594"
     },
@@ -5092,9 +5008,15 @@
     },
     {
       "company": "coinbase",
-      "title": "Risk & Monitoring Analyst IV",
+      "title": "Risk & Monitoring Analyst III",
       "location": "Remote - UK",
-      "url": "https://www.coinbase.com/careers/positions/8049976?gh_jid=8049976"
+      "url": "https://www.coinbase.com/careers/positions/8147696?gh_jid=8147696"
+    },
+    {
+      "company": "coinbase",
+      "title": "Risk & Monitoring Analyst III",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597"
     },
     {
       "company": "coinbase",
@@ -5104,9 +5026,27 @@
     },
     {
       "company": "coinbase",
+      "title": "Risk & Monitoring Analyst IV",
+      "location": "Remote - UK",
+      "url": "https://www.coinbase.com/careers/positions/8049976?gh_jid=8049976"
+    },
+    {
+      "company": "coinbase",
+      "title": "Sales Enablement Manager",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8470451?gh_jid=8470451"
+    },
+    {
+      "company": "coinbase",
       "title": "Sales Intern",
       "location": "Hybrid - New York, NY",
       "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551"
+    },
+    {
+      "company": "coinbase",
+      "title": "Screening Manager",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8460723?gh_jid=8460723"
     },
     {
       "company": "coinbase",
@@ -5369,14 +5309,14 @@
     {
       "company": "coinbase",
       "title": "Senior Software Engineer",
-      "location": "Remote - Brazil",
-      "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072"
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034"
     },
     {
       "company": "coinbase",
       "title": "Senior Software Engineer",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034"
+      "location": "Remote - Brazil",
+      "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072"
     },
     {
       "company": "coinbase",
@@ -5387,14 +5327,14 @@
     {
       "company": "coinbase",
       "title": "Senior Software Engineer, Backend (Consumer - Risk)",
-      "location": "Remote - Canada",
-      "url": "https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686"
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163"
     },
     {
       "company": "coinbase",
       "title": "Senior Software Engineer, Backend (Consumer - Risk)",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163"
+      "location": "Remote - Canada",
+      "url": "https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686"
     },
     {
       "company": "coinbase",
@@ -5430,13 +5370,13 @@
       "company": "coinbase",
       "title": "Senior Software Engineer, Core Reliability",
       "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
+      "url": "https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944"
     },
     {
       "company": "coinbase",
       "title": "Senior Software Engineer, Core Reliability",
       "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944"
+      "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
     },
     {
       "company": "coinbase",
@@ -5530,12 +5470,6 @@
     },
     {
       "company": "coinbase",
-      "title": "Senior Software Engineer, Test Infrastructure",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406"
-    },
-    {
-      "company": "coinbase",
       "title": "Senior Software Engineer, TRUST Network",
       "location": "Remote - USA",
       "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463"
@@ -5578,9 +5512,9 @@
     },
     {
       "company": "coinbase",
-      "title": "Software Engineer",
+      "title": "Site Reliability Engineer",
       "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733"
+      "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910"
     },
     {
       "company": "coinbase",
@@ -5592,13 +5526,13 @@
       "company": "coinbase",
       "title": "Software Engineer",
       "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950"
+      "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733"
     },
     {
       "company": "coinbase",
-      "title": "Software Engineer, Blockchain Platform Nodes",
+      "title": "Software Engineer",
       "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8105437?gh_jid=8105437"
+      "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950"
     },
     {
       "company": "coinbase",
@@ -5735,14 +5669,14 @@
     {
       "company": "coinbase",
       "title": "Staff Software Engineer",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618"
+      "location": "Remote - Israel",
+      "url": "https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650"
     },
     {
       "company": "coinbase",
       "title": "Staff Software Engineer",
-      "location": "Remote - Israel",
-      "url": "https://www.coinbase.com/careers/positions/8021650?gh_jid=8021650"
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618"
     },
     {
       "company": "coinbase",
@@ -5753,14 +5687,14 @@
     {
       "company": "coinbase",
       "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846"
+      "location": "Remote - Canada",
+      "url": "https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515"
     },
     {
       "company": "coinbase",
       "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
-      "location": "Remote - Canada",
-      "url": "https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515"
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846"
     },
     {
       "company": "coinbase",
@@ -5797,6 +5731,12 @@
       "title": "Staff Software Engineer, Customer Administration",
       "location": "Remote - India",
       "url": "https://www.coinbase.com/careers/positions/8054153?gh_jid=8054153"
+    },
+    {
+      "company": "coinbase",
+      "title": "Staff Software Engineer, Data Platform",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697"
     },
     {
       "company": "coinbase",
@@ -5873,14 +5813,14 @@
     {
       "company": "coinbase",
       "title": "Staff Software Engineer, Security Platform",
-      "location": "Remote - India",
-      "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
     },
     {
       "company": "coinbase",
       "title": "Staff Software Engineer, Security Platform",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
+      "location": "Remote - India",
+      "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
     },
     {
       "company": "coinbase",
@@ -6083,14 +6023,14 @@
     {
       "company": "airbnb",
       "title": "Hotels Country Lead",
-      "location": "Milan, Italy",
-      "url": "https://careers.airbnb.com/positions/8444243?gh_jid=8444243"
+      "location": "Barcelona, Madrid",
+      "url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340"
     },
     {
       "company": "airbnb",
       "title": "Hotels Country Lead",
-      "location": "Barcelona, Madrid",
-      "url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340"
+      "location": "Milan, Italy",
+      "url": "https://careers.airbnb.com/positions/8444243?gh_jid=8444243"
     },
     {
       "company": "airbnb",
@@ -6178,42 +6118,6 @@
     },
     {
       "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "London, United Kingdom",
-      "url": "https://careers.airbnb.com/positions/8303917?gh_jid=8303917"
-    },
-    {
-      "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "Paris, France",
-      "url": "https://careers.airbnb.com/positions/8303963?gh_jid=8303963"
-    },
-    {
-      "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "Milan, Italy",
-      "url": "https://careers.airbnb.com/positions/8303967?gh_jid=8303967"
-    },
-    {
-      "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "Berlin, Germany",
-      "url": "https://careers.airbnb.com/positions/8303970?gh_jid=8303970"
-    },
-    {
-      "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "Dublin, Ireland",
-      "url": "https://careers.airbnb.com/positions/8303971?gh_jid=8303971"
-    },
-    {
-      "company": "airbnb",
-      "title": "Manager, Key Accounts - Hotels",
-      "location": "Barcelona, Spain",
-      "url": "https://careers.airbnb.com/positions/8303966?gh_jid=8303966"
-    },
-    {
-      "company": "airbnb",
       "title": "Manager, Premium Support",
       "location": "Canada",
       "url": "https://careers.airbnb.com/positions/7862109?gh_jid=7862109"
@@ -6233,14 +6137,14 @@
     {
       "company": "airbnb",
       "title": "Market Associate",
-      "location": "Paris, France",
-      "url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218"
+      "location": "Barcelona, Spain",
+      "url": "https://careers.airbnb.com/positions/8300839?gh_jid=8300839"
     },
     {
       "company": "airbnb",
       "title": "Market Associate",
-      "location": "Barcelona, Spain",
-      "url": "https://careers.airbnb.com/positions/8300839?gh_jid=8300839"
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218"
     },
     {
       "company": "airbnb",
@@ -6257,8 +6161,8 @@
     {
       "company": "airbnb",
       "title": "Market Manager",
-      "location": "Missouri, United States",
-      "url": "https://careers.airbnb.com/positions/8260061?gh_jid=8260061"
+      "location": "London, United Kingdom",
+      "url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893"
     },
     {
       "company": "airbnb",
@@ -6269,8 +6173,8 @@
     {
       "company": "airbnb",
       "title": "Market Manager",
-      "location": "London, United Kingdom",
-      "url": "https://careers.airbnb.com/positions/8336893?gh_jid=8336893"
+      "location": "Missouri, United States",
+      "url": "https://careers.airbnb.com/positions/8260061?gh_jid=8260061"
     },
     {
       "company": "airbnb",
@@ -6283,6 +6187,12 @@
       "title": "Market Manager, France (Hotels)",
       "location": "Paris, France",
       "url": "https://careers.airbnb.com/positions/8272909?gh_jid=8272909"
+    },
+    {
+      "company": "airbnb",
+      "title": "Market Manager, Greece",
+      "location": "Athens, Greece",
+      "url": "https://careers.airbnb.com/positions/8463862?gh_jid=8463862"
     },
     {
       "company": "airbnb",
@@ -6316,13 +6226,7 @@
     },
     {
       "company": "airbnb",
-      "title": "Operations Analyst",
-      "location": "Gurugram, India",
-      "url": "https://careers.airbnb.com/positions/8440594?gh_jid=8440594"
-    },
-    {
-      "company": "airbnb",
-      "title": "Operations Manager",
+      "title": "Operations Manager - 12 month fixed term contract",
       "location": "Luxembourg",
       "url": "https://careers.airbnb.com/positions/8432986?gh_jid=8432986"
     },
@@ -6414,13 +6318,13 @@
       "company": "airbnb",
       "title": "Programs and Business Operations Lead",
       "location": "San Francisco, United States",
-      "url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393"
+      "url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335"
     },
     {
       "company": "airbnb",
       "title": "Programs and Business Operations Lead",
       "location": "San Francisco, United States",
-      "url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335"
+      "url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393"
     },
     {
       "company": "airbnb",
@@ -6431,14 +6335,14 @@
     {
       "company": "airbnb",
       "title": "Recruiter, Commercial (12-Month Contract)",
-      "location": "Tokyo, Japan",
-      "url": "https://careers.airbnb.com/positions/8377745?gh_jid=8377745"
+      "location": "Sydney, Australia",
+      "url": "https://careers.airbnb.com/positions/8377478?gh_jid=8377478"
     },
     {
       "company": "airbnb",
       "title": "Recruiter, Commercial (12-Month Contract)",
-      "location": "Sydney, Australia",
-      "url": "https://careers.airbnb.com/positions/8377478?gh_jid=8377478"
+      "location": "Tokyo, Japan",
+      "url": "https://careers.airbnb.com/positions/8377745?gh_jid=8377745"
     },
     {
       "company": "airbnb",
@@ -6593,8 +6497,8 @@
     {
       "company": "airbnb",
       "title": "Senior Key Accounts Manager",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090"
+      "location": "Barcelona or Madrid, Spain",
+      "url": "https://careers.airbnb.com/positions/8382875?gh_jid=8382875"
     },
     {
       "company": "airbnb",
@@ -6605,8 +6509,8 @@
     {
       "company": "airbnb",
       "title": "Senior Key Accounts Manager",
-      "location": "Barcelona or Madrid, Spain",
-      "url": "https://careers.airbnb.com/positions/8382875?gh_jid=8382875"
+      "location": "London, United Kingdom",
+      "url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070"
     },
     {
       "company": "airbnb",
@@ -6617,8 +6521,8 @@
     {
       "company": "airbnb",
       "title": "Senior Key Accounts Manager",
-      "location": "London, United Kingdom",
-      "url": "https://careers.airbnb.com/positions/8383070?gh_jid=8383070"
+      "location": "Amsterdam, Netherlands",
+      "url": "https://careers.airbnb.com/positions/8383090?gh_jid=8383090"
     },
     {
       "company": "airbnb",
@@ -6648,19 +6552,25 @@
       "company": "airbnb",
       "title": "Senior Machine Learning Engineer, Trust",
       "location": "San Francisco, CA",
-      "url": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355"
+      "url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153"
     },
     {
       "company": "airbnb",
       "title": "Senior Machine Learning Engineer, Trust",
       "location": "San Francisco, CA",
-      "url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153"
+      "url": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355"
     },
     {
       "company": "airbnb",
       "title": "Senior Manager, Community Policy",
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8337229?gh_jid=8337229"
+    },
+    {
+      "company": "airbnb",
+      "title": "Senior Manager, Global Investigations",
+      "location": "San Francisco, United States",
+      "url": "https://careers.airbnb.com/positions/8438204?gh_jid=8438204"
     },
     {
       "company": "airbnb",
@@ -6683,7 +6593,7 @@
     {
       "company": "airbnb",
       "title": "Senior Manager, Technical Brand & Content",
-      "location": "Remote - United States",
+      "location": "San Francisco, CA - US",
       "url": "https://careers.airbnb.com/positions/8259671?gh_jid=8259671"
     },
     {
@@ -6694,15 +6604,15 @@
     },
     {
       "company": "airbnb",
-      "title": "Senior Market Manager",
-      "location": "London, United Kingdom",
-      "url": "https://careers.airbnb.com/positions/8336959?gh_jid=8336959"
-    },
-    {
-      "company": "airbnb",
       "title": "Senior Market Manager, Hotels",
       "location": "Sydney, Australia",
       "url": "https://careers.airbnb.com/positions/7587869?gh_jid=7587869"
+    },
+    {
+      "company": "airbnb",
+      "title": "Senior Market Manager, Luxe",
+      "location": "Mexico City, Mexico",
+      "url": "https://careers.airbnb.com/positions/8381734?gh_jid=8381734"
     },
     {
       "company": "airbnb",
@@ -6712,9 +6622,9 @@
     },
     {
       "company": "airbnb",
-      "title": "Senior Market Manager, Luxe",
-      "location": "Mexico City, Mexico",
-      "url": "https://careers.airbnb.com/positions/8381734?gh_jid=8381734"
+      "title": "Senior Market Manager, Portugal",
+      "location": "Lisbon, Portugal",
+      "url": "https://careers.airbnb.com/positions/8463922?gh_jid=8463922"
     },
     {
       "company": "airbnb",
@@ -6869,14 +6779,14 @@
     {
       "company": "airbnb",
       "title": "Sp\u00e9cialiste au Support Premium",
-      "location": "Montreal, Canada, Toronto, Canada, Vancouver, Canada",
-      "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257"
+      "location": "Canada",
+      "url": "https://careers.airbnb.com/positions/8080767?gh_jid=8080767"
     },
     {
       "company": "airbnb",
       "title": "Sp\u00e9cialiste au Support Premium",
-      "location": "Canada",
-      "url": "https://careers.airbnb.com/positions/8080767?gh_jid=8080767"
+      "location": "Montreal, Canada, Toronto, Canada, Vancouver, Canada",
+      "url": "https://careers.airbnb.com/positions/7230257?gh_jid=7230257"
     },
     {
       "company": "airbnb",
@@ -6913,12 +6823,6 @@
       "title": "Staff Experience Designer, International",
       "location": "Singapore",
       "url": "https://careers.airbnb.com/positions/8121074?gh_jid=8121074"
-    },
-    {
-      "company": "airbnb",
-      "title": "Staff iOS Engineer, App Foundation",
-      "location": "Remote, USA",
-      "url": "https://careers.airbnb.com/positions/8443252?gh_jid=8443252"
     },
     {
       "company": "airbnb",
@@ -7007,14 +6911,14 @@
     {
       "company": "airbnb",
       "title": "Support Specialist, Safety",
-      "location": "Canada",
-      "url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293"
+      "location": "Korea",
+      "url": "https://careers.airbnb.com/positions/7964996?gh_jid=7964996"
     },
     {
       "company": "airbnb",
       "title": "Support Specialist, Safety",
-      "location": "Korea",
-      "url": "https://careers.airbnb.com/positions/7964996?gh_jid=7964996"
+      "location": "Canada",
+      "url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293"
     },
     {
       "company": "airbnb",
@@ -7027,6 +6931,12 @@
       "title": "Tax Senior Principal, New Business Initiatives",
       "location": "San Francisco, United States",
       "url": "https://careers.airbnb.com/positions/8411290?gh_jid=8411290"
+    },
+    {
+      "company": "airbnb",
+      "title": "Team Lead, Account Management",
+      "location": "London, United Kingdom",
+      "url": "https://careers.airbnb.com/positions/8336959?gh_jid=8336959"
     },
     {
       "company": "airbnb",
@@ -7084,6 +6994,12 @@
     },
     {
       "company": "discord",
+      "title": "Program Manager, Fraud and Payments Risk",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8771059002"
+    },
+    {
+      "company": "discord",
       "title": "QA/DevOps Engineer",
       "location": "San Francisco Bay Area or Remote (U.S.)",
       "url": "https://job-boards.greenhouse.io/discord/jobs/8703614002"
@@ -7135,12 +7051,6 @@
       "title": "Senior Product Designer, Consumer Revenue",
       "location": "San Francisco Bay Area",
       "url": "https://job-boards.greenhouse.io/discord/jobs/8731898002"
-    },
-    {
-      "company": "discord",
-      "title": "Senior Software Engineer, Consumer Revenue",
-      "location": "San Francisco Bay Area",
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8731320002"
     },
     {
       "company": "discord",
@@ -7420,6 +7330,12 @@
     },
     {
       "company": "figma",
+      "title": "Customer Support Specialist",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6277975004?gh_jid=6277975004"
+    },
+    {
+      "company": "figma",
       "title": "Customer Support Specialist (Bengaluru, India)",
       "location": "Bengaluru, India",
       "url": "https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004"
@@ -7579,6 +7495,12 @@
       "title": "Growth Marketing Manager - Figma Weave (New York, United States)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004"
+    },
+    {
+      "company": "figma",
+      "title": "L&D & Onboarding Partner",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
     },
     {
       "company": "figma",
@@ -7762,12 +7684,6 @@
     },
     {
       "company": "figma",
-      "title": "PhD Intern, Software Engineer - Graphics (2027)",
-      "location": "San Francisco, CA \u2022 New York, NY",
-      "url": "https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004"
-    },
-    {
-      "company": "figma",
       "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004"
@@ -7798,6 +7714,12 @@
     },
     {
       "company": "figma",
+      "title": "Product Designer, FigJam",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004"
+    },
+    {
+      "company": "figma",
       "title": "Product Designer - Figma Weave (Tel Aviv, Israel)",
       "location": "Tel Aviv, Israel",
       "url": "https://boards.greenhouse.io/figma/jobs/6247174004?gh_jid=6247174004"
@@ -7822,7 +7744,7 @@
     },
     {
       "company": "figma",
-      "title": "Product Manager, Collaboration Tools",
+      "title": "Product Manager, FigJam",
       "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
       "url": "https://boards.greenhouse.io/figma/jobs/6134770004?gh_jid=6134770004"
     },
@@ -8118,31 +8040,19 @@
       "company": "dropbox",
       "title": "Backend Product Software Engineer",
       "location": "Remote - Mexico",
-      "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226"
+      "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701"
     },
     {
       "company": "dropbox",
       "title": "Backend Product Software Engineer",
       "location": "Remote - Mexico",
-      "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701"
+      "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226"
     },
     {
       "company": "dropbox",
       "title": "Compliance Program Manager",
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8431856?gh_jid=8431856"
-    },
-    {
-      "company": "dropbox",
-      "title": "Customer Success Business Operations Manager",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8411604?gh_jid=8411604"
-    },
-    {
-      "company": "dropbox",
-      "title": "Customer Success Business Operations Manager",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8411603?gh_jid=8411603"
     },
     {
       "company": "dropbox",
@@ -8183,14 +8093,14 @@
     {
       "company": "dropbox",
       "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8381093?gh_jid=8381093"
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092"
     },
     {
       "company": "dropbox",
       "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8381092?gh_jid=8381092"
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8381093?gh_jid=8381093"
     },
     {
       "company": "dropbox",
@@ -8273,14 +8183,14 @@
     {
       "company": "dropbox",
       "title": "Marketing Analytics Manager, Revenue Operations",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661"
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660"
     },
     {
       "company": "dropbox",
       "title": "Marketing Analytics Manager, Revenue Operations",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660"
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8366661?gh_jid=8366661"
     },
     {
       "company": "dropbox",
@@ -8290,15 +8200,27 @@
     },
     {
       "company": "dropbox",
-      "title": "Principal Software Engineer, Product Engineering",
+      "title": "Principal Product Manager, Dropbox Agent Cloud",
       "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8261916?gh_jid=8261916"
+      "url": "https://jobs.dropbox.com/listing/8469734?gh_jid=8469734"
+    },
+    {
+      "company": "dropbox",
+      "title": "Principal Product Manager, Dropbox Agent Cloud",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8469729?gh_jid=8469729"
     },
     {
       "company": "dropbox",
       "title": "Principal Software Engineer, Product Engineering",
       "location": "Remote - US: All locations",
       "url": "https://jobs.dropbox.com/listing/8261911?gh_jid=8261911"
+    },
+    {
+      "company": "dropbox",
+      "title": "Principal Software Engineer, Product Engineering",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8261916?gh_jid=8261916"
     },
     {
       "company": "dropbox",
@@ -8345,14 +8267,14 @@
     {
       "company": "dropbox",
       "title": "Security Engineer, IAM",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328534?gh_jid=8328534"
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8328537?gh_jid=8328537"
     },
     {
       "company": "dropbox",
       "title": "Security Engineer, IAM",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328537?gh_jid=8328537"
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8328534?gh_jid=8328534"
     },
     {
       "company": "dropbox",
@@ -8380,9 +8302,15 @@
     },
     {
       "company": "dropbox",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "location": "Remote - Poland",
-      "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520"
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490"
+    },
+    {
+      "company": "dropbox",
+      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489"
     },
     {
       "company": "dropbox",
@@ -8404,6 +8332,12 @@
     },
     {
       "company": "dropbox",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "location": "Remote - Poland",
+      "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520"
+    },
+    {
+      "company": "dropbox",
       "title": "Senior Backend Product Software Engineer",
       "location": "Remote - Poland",
       "url": "https://jobs.dropbox.com/listing/6330333?gh_jid=6330333"
@@ -8417,14 +8351,14 @@
     {
       "company": "dropbox",
       "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
     },
     {
       "company": "dropbox",
       "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941"
     },
     {
       "company": "dropbox",
@@ -8459,26 +8393,26 @@
     {
       "company": "dropbox",
       "title": "Senior Field Event Marketing Manager",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745"
-    },
-    {
-      "company": "dropbox",
-      "title": "Senior Field Event Marketing Manager",
       "location": "Remote - Canada: Select locations",
       "url": "https://jobs.dropbox.com/listing/8411746?gh_jid=8411746"
     },
     {
       "company": "dropbox",
-      "title": "Senior Full Stack Product Software Engineer, Application Platform",
-      "location": "Remote - Mexico",
-      "url": "https://jobs.dropbox.com/listing/8371077?gh_jid=8371077"
+      "title": "Senior Field Event Marketing Manager",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745"
     },
     {
       "company": "dropbox",
       "title": "Senior Full Stack Product Software Engineer, Application Platform",
       "location": "Remote - Poland",
       "url": "https://jobs.dropbox.com/listing/8371054?gh_jid=8371054"
+    },
+    {
+      "company": "dropbox",
+      "title": "Senior Full Stack Product Software Engineer, Application Platform",
+      "location": "Remote - Mexico",
+      "url": "https://jobs.dropbox.com/listing/8371077?gh_jid=8371077"
     },
     {
       "company": "dropbox",
@@ -8489,14 +8423,14 @@
     {
       "company": "dropbox",
       "title": "Senior Product Manager, Web Experience",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062"
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063"
     },
     {
       "company": "dropbox",
       "title": "Senior Product Manager, Web Experience",
-      "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8430063?gh_jid=8430063"
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062"
     },
     {
       "company": "dropbox",
@@ -8560,15 +8494,21 @@
     },
     {
       "company": "dropbox",
-      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
       "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718"
+      "url": "https://jobs.dropbox.com/listing/8443111?gh_jid=8443111"
+    },
+    {
+      "company": "dropbox",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
     },
     {
       "company": "dropbox",
       "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
       "location": "Remote - Canada: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8469726?gh_jid=8469726"
+      "url": "https://jobs.dropbox.com/listing/8469718?gh_jid=8469718"
     },
     {
       "company": "dropbox",
@@ -8581,6 +8521,12 @@
       "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
       "location": "Remote - US: All locations",
       "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714"
+    },
+    {
+      "company": "dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8469726?gh_jid=8469726"
     },
     {
       "company": "dropbox",
@@ -8633,12 +8579,6 @@
     {
       "company": "reddit",
       "title": "Agency Partner Manager",
-      "location": "London, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8404176"
-    },
-    {
-      "company": "reddit",
-      "title": "Agency Partner Manager",
       "location": "New York City, NY",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8404171"
     },
@@ -8647,6 +8587,12 @@
       "title": "Agency Partner Manager",
       "location": "Toronto, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8337323"
+    },
+    {
+      "company": "reddit",
+      "title": "Agency Partner Manager",
+      "location": "London, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8404176"
     },
     {
       "company": "reddit",
@@ -8662,15 +8608,21 @@
     },
     {
       "company": "reddit",
-      "title": "Chief of Staff, Global Sales",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521"
+      "title": "Associate General Counsel, Tech Transactions",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8473292"
     },
     {
       "company": "reddit",
       "title": "Chief of Staff, Global Sales",
       "location": "London, United Kingdom",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8249259"
+    },
+    {
+      "company": "reddit",
+      "title": "Chief of Staff, Global Sales",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8187521"
     },
     {
       "company": "reddit",
@@ -8717,14 +8669,14 @@
     {
       "company": "reddit",
       "title": "Community Manager \u2013 French Speaking (12-Month Contract)",
-      "location": "Remote - United Kingdom",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8143677"
+      "location": "Remote - Ireland",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8275964"
     },
     {
       "company": "reddit",
       "title": "Community Manager \u2013 French Speaking (12-Month Contract)",
-      "location": "Remote - Ireland",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8275964"
+      "location": "Remote - United Kingdom",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8143677"
     },
     {
       "company": "reddit",
@@ -8741,14 +8693,14 @@
     {
       "company": "reddit",
       "title": "Director, Mid-Market Sales (B2B Services)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429734"
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429659"
     },
     {
       "company": "reddit",
       "title": "Director, Mid-Market Sales (B2B Services)",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429659"
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8429734"
     },
     {
       "company": "reddit",
@@ -8860,6 +8812,12 @@
     },
     {
       "company": "reddit",
+      "title": "Lead GTM Enablement Program Manager",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8434353"
+    },
+    {
+      "company": "reddit",
       "title": "Lead GTM Strategy & Analytics Partner",
       "location": "New York City, NY",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8414916"
@@ -8903,8 +8861,8 @@
     {
       "company": "reddit",
       "title": "Manager, Creative Strategy",
-      "location": "Los Angeles, CA",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8406146"
+      "location": "Chicago, IL",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8406144"
     },
     {
       "company": "reddit",
@@ -8921,8 +8879,8 @@
     {
       "company": "reddit",
       "title": "Manager, Creative Strategy",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8406144"
+      "location": "Los Angeles, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8406146"
     },
     {
       "company": "reddit",
@@ -9166,12 +9124,6 @@
     },
     {
       "company": "reddit",
-      "title": "Senior Frontend Engineer, Ads Creative",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8175520"
-    },
-    {
-      "company": "reddit",
       "title": "Senior Frontend Software Engineer, Consumer Engineering",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8147617"
@@ -9251,6 +9203,12 @@
     {
       "company": "reddit",
       "title": "Senior Marketing Science Partner",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465326"
+    },
+    {
+      "company": "reddit",
+      "title": "Senior Marketing Science Partner",
       "location": "Toronto, Canada",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8465335"
     },
@@ -9293,14 +9251,14 @@
     {
       "company": "reddit",
       "title": "Senior Software Engineer, Ads",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091"
+      "location": "Remote - Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093"
     },
     {
       "company": "reddit",
       "title": "Senior Software Engineer, Ads",
-      "location": "Remote - Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093"
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091"
     },
     {
       "company": "reddit",
@@ -9431,14 +9389,14 @@
     {
       "company": "reddit",
       "title": "Software Engineer, Ads",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397"
+      "location": "Remote - Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458"
     },
     {
       "company": "reddit",
       "title": "Software Engineer, Ads",
-      "location": "Remote - Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458"
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397"
     },
     {
       "company": "reddit",
@@ -9485,14 +9443,14 @@
     {
       "company": "reddit",
       "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076"
+      "location": "Remote - British Columbia, Canada",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609"
     },
     {
       "company": "reddit",
       "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-      "location": "Remote - British Columbia, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609"
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076"
     },
     {
       "company": "reddit",
@@ -9515,12 +9473,6 @@
     {
       "company": "reddit",
       "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
-      "location": "Remote - The Netherlands",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8018517"
-    },
-    {
-      "company": "reddit",
-      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
       "location": "Remote - United Kingdom",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8018513"
     },
@@ -9529,6 +9481,12 @@
       "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
       "location": "New York City, NY",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8382925"
+    },
+    {
+      "company": "reddit",
+      "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
+      "location": "Remote - The Netherlands",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8018517"
     },
     {
       "company": "reddit",
@@ -9576,13 +9534,13 @@
       "company": "reddit",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162"
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056"
     },
     {
       "company": "reddit",
       "title": "Staff Product Manager, Agentic Ads Buying",
       "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056"
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162"
     },
     {
       "company": "reddit",
@@ -9667,18 +9625,6 @@
       "title": "Technical Solutions Manager, App Ads",
       "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282187"
-    },
-    {
-      "company": "gitlab",
-      "title": "Associate Backend Engineer",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Backend Engineer, GitLab Orbit",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002"
     },
     {
       "company": "gitlab",
@@ -9898,12 +9844,6 @@
     },
     {
       "company": "gitlab",
-      "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
-      "location": "Remote, Canada; Remote, United Kingdom; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002"
-    },
-    {
-      "company": "gitlab",
       "title": "Director of Product Management, Platforms",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8893054002"
@@ -9928,18 +9868,6 @@
     },
     {
       "company": "gitlab",
-      "title": "Ecosystem Operations Specialist",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907694002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Enablement Operations Manager",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943456002"
-    },
-    {
-      "company": "gitlab",
       "title": "Engineering Manager, Architecture Engineering: Async",
       "location": "Remote, Poland; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002"
@@ -9949,12 +9877,6 @@
       "title": "Engineering Manager, Dedicated Integrations",
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8636648002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Engineering Manager, Security Platform: Authentication",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929723002"
     },
     {
       "company": "gitlab",
@@ -10037,14 +9959,14 @@
     {
       "company": "gitlab",
       "title": "Intermediate Backend Engineer",
-      "location": "Remote, Israel",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002"
+      "location": "Remote, Poland",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
     },
     {
       "company": "gitlab",
       "title": "Intermediate Backend Engineer",
-      "location": "Remote, Poland",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
+      "location": "Remote, Israel",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002"
     },
     {
       "company": "gitlab",
@@ -10069,12 +9991,6 @@
       "title": "Intermediate Backend Engineer, Pipeline Authoring",
       "location": "Remote, Poland",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Intermediate Backend Engineer , Security Factory",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8890971002"
     },
     {
       "company": "gitlab",
@@ -10153,12 +10069,6 @@
       "title": "Manager, Assigned Support Engineering (EMEA)",
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8861795002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Manager, Corporate Security - Platform Security",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940626002"
     },
     {
       "company": "gitlab",
@@ -10270,12 +10180,6 @@
     },
     {
       "company": "gitlab",
-      "title": "Principal Security Researcher",
-      "location": "Remote, Canada; Remote, Israel; Remote, United Kingdom; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8731718002"
-    },
-    {
-      "company": "gitlab",
       "title": "Principal Strategic Sourcing Lead - Technology",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8642786002"
@@ -10289,14 +10193,20 @@
     {
       "company": "gitlab",
       "title": "Professional Services, Program Manager",
+      "location": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957093002"
+    },
+    {
+      "company": "gitlab",
+      "title": "Professional Services, Program Manager",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929468002"
     },
     {
       "company": "gitlab",
-      "title": "Professional Services, Program Manager",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957093002"
+      "title": "Professional Services Technical Architect",
+      "location": "Remote, KSA",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8967026002"
     },
     {
       "company": "gitlab",
@@ -10393,6 +10303,12 @@
       "title": "Regional Sales Director",
       "location": "Remote, Germany",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860219002"
+    },
+    {
+      "company": "gitlab",
+      "title": "Regional Sales Director - California",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977003002"
     },
     {
       "company": "gitlab",
@@ -10522,6 +10438,12 @@
     },
     {
       "company": "gitlab",
+      "title": "Senior Enablement Pricing Strategist",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
+    },
+    {
+      "company": "gitlab",
       "title": "Senior Engagement Manager - Professional Services Sales,  EMEA",
       "location": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937862002"
@@ -10591,6 +10513,12 @@
       "title": "Senior Partner Solutions Manager, Strategic Partnerships",
       "location": "Remote, Canada; Remote, India; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8863314002"
+    },
+    {
+      "company": "gitlab",
+      "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+      "location": "Remote, United Kingdom; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8845483002"
     },
     {
       "company": "gitlab",
@@ -10666,27 +10594,15 @@
     },
     {
       "company": "gitlab",
-      "title": "Senior Software Engineer, SSCS : Authentication",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8878486002"
-    },
-    {
-      "company": "gitlab",
       "title": "Senior Solutions Architect",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8731996002"
+      "location": "Remote, Germany",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002"
     },
     {
       "company": "gitlab",
       "title": "Senior Solutions Architect",
       "location": "Remote, South Korea",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8783485002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Senior Solutions Architect",
-      "location": "Remote, Germany",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002"
     },
     {
       "company": "gitlab",
@@ -10745,6 +10661,12 @@
     {
       "company": "gitlab",
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "location": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002"
+    },
+    {
+      "company": "gitlab",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002"
     },
@@ -10753,12 +10675,6 @@
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
       "location": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002"
     },
     {
       "company": "gitlab",
@@ -10846,6 +10762,12 @@
     },
     {
       "company": "gitlab",
+      "title": "Solutions Architect (Singapore)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002"
+    },
+    {
+      "company": "gitlab",
       "title": "Solutions Architect - SLED (East)",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8941364002"
@@ -10894,6 +10816,12 @@
     },
     {
       "company": "gitlab",
+      "title": "Staff Backend Engineer, Trusted Agentic Development",
+      "location": "Remote, Poland",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978340002"
+    },
+    {
+      "company": "gitlab",
       "title": "Staff Backend Engineer, Unified Search and Query API",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
@@ -10915,12 +10843,6 @@
       "title": "Staff Security Engineer, IAM",
       "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970034002"
-    },
-    {
-      "company": "gitlab",
-      "title": "Staff Site Reliability Engineer, Environment Automation",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8800489002"
     },
     {
       "company": "gitlab",
@@ -11047,6 +10969,12 @@
       "title": "Strategic Account Executive - Singapore",
       "location": "Remote, Singapore",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8887399002"
+    },
+    {
+      "company": "gitlab",
+      "title": "Strategic Account Executive - SoCal",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976511002"
     },
     {
       "company": "gitlab",
